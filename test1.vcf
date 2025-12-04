@@ -1,0 +1,49 @@
+##fileformat=VCFv4.2
+##source=synthetic_test
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	IND1	IND2	IND3	IND4
+chr1	100	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	200	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	300	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	400	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	500	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	600	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	700	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	800	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	900	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+
+# IND1 long inbred block: positions 1000..3000 (inclusive, 21 sites)
+chr1	1000	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1100	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1200	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1300	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1400	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1500	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1600	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1700	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1800	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	1900	.	A	G	.	PASS	.	GT	0|0	0|1	0|1	0|1
+chr1	2000	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2100	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2200	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2300	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2400	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2500	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2600	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2700	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2800	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	2900	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+chr1	3000	.	A	G	.	PASS	.	GT	0|0	0|0	0|1	0|1
+
+# IND2 inbred block: positions 2000..3600 (inclusive, 17 sites)
+chr1	3100	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+chr1	3200	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+chr1	3300	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+chr1	3400	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+chr1	3500	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+chr1	3600	.	A	G	.	PASS	.	GT	0|1	0|0	0|1	0|1
+
+# tail - back to mostly het
+chr1	3700	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	3800	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	3900	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1
+chr1	4000	.	A	G	.	PASS	.	GT	0|1	0|1	0|1	0|1

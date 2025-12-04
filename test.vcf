@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##source=test
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	IND1	IND2
+1	10	.	A	G	.	.	.	GT	0|0	1|0
+1	20	.	A	G	.	.	.	GT	0|1	0|1
+1	30	.	A	G	.	.	.	GT	1|1	0|0
+1	40	.	A	G	.	.	.	GT	0|0	1|1
+1	50	.	A	G	.	.	.	GT	0|1	0|1
